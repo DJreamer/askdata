@@ -1,0 +1,58 @@
+# Secrets and local environment settings (keep the public templates).
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+.pypirc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies and bundled runtimes, at any depth.
+node_modules/
+.venv/
+venv/
+.python311/
+.node/
+.downloads/
+
+# Build output, Python bytecode and tool caches.
+dist/
+build/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+
+# Local datasets, indexes, saved query results and session archives.
+# Recreate demo data with the scripts documented in README.md.
+/backend/data/*
+!/backend/data/README.md
+
+# Logs, editor settings and operating-system files.
+*.log
+*.log.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Local command notes and an empty lockfile from a root-level install.
+# The application lockfile in frontend/package-lock.json stays included.
+/start
+/package-lock.json
